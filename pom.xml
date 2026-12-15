@@ -68,13 +68,14 @@
     <version>5.9.1</version>
     <scope>test</scope>
 </dependency>
+        <!-- Runs the JUnit 4 tests on the JUnit 5 platform, next to the Jupiter ones -->
+        <dependency>
+            <groupId>org.junit.vintage</groupId>
+            <artifactId>junit-vintage-engine</artifactId>
+            <version>5.9.1</version>
+            <scope>test</scope>
+        </dependency>
 
-    <dependency>
-    <groupId>org.junit.jupiter</groupId>
-    <artifactId>junit-jupiter-engine</artifactId>
-    <version>5.3.1</version>
-    <scope>test</scope>
-</dependency>
 
 <dependency>
   <groupId>org.apache.maven.plugins</groupId>
